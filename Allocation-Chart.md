@@ -2,8 +2,11 @@
 Allocation Chart
 
 TOKEN NAME : iUVOcoin
+
 TOTAL TOKEN ISSUED ; 20,000,000
+
 TOKEN FOR SALE ; 12,000,000
+
 TOKEN HARD CAP ; 8,000,000
 
 Token buyback program
